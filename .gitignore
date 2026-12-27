@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+feedcheck.html
+.claude/settings.local.json

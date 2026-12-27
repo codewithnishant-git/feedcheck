@@ -1,0 +1,11 @@
+{
+  "name": "feedcheck",
+  "owner": { "name": "feedcheck contributors" },
+  "plugins": [
+    {
+      "name": "feedcheck",
+      "source": "./",
+      "description": "See your YouTube thumbnail and title the way the feed shows them, next to real videos, before you upload."
+    }
+  ]
+}

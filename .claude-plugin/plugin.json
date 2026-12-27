@@ -1,0 +1,7 @@
+{
+  "name": "feedcheck",
+  "version": "0.1.0",
+  "description": "See your YouTube thumbnail and title the way the feed shows them, next to real videos, before you upload.",
+  "license": "MIT",
+  "keywords": ["youtube", "thumbnail", "creator", "preview"]
+}
